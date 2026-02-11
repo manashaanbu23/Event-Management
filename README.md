@@ -95,21 +95,37 @@ Stores task progress logs with date and notes.
 
 ⚠️ Custom Exceptions
 Exception	Purpose
+
 EventNotFoundException	Invalid event reference
+
 TaskNotFoundException	Invalid task reference
+
 InvalidTaskOperationException	Invalid operations (duplicate assignment, empty notes, etc.)
+
 ⚙️ Core Service Methods
+
 Method	Function
+
 addEvent()	Register event
+
 findEvent()	Retrieve event
+
 addTask()	Add task to event
+
 findTask()	Retrieve task
+
 assignStaffToTask()	Assign staff
+
 updateTaskStatus()	Update progress
+
 recordTaskUpdate()	Log updates
+
 getTasksForEvent()	List event tasks
+
 generateEventSummary()	Readiness report
+
 ▶️ Sample Execution Flow
+
 Add Event → Add Task → Assign Staff → Update Task → Generate Summary
 
 <img width="976" height="408" alt="image" src="https://github.com/user-attachments/assets/d6d166cb-9314-47a5-9625-80b34ddeb341" />
