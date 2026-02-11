@@ -42,25 +42,28 @@ Data Storage	ArrayList (In-Memory)
 Architecture	Layered Architecture
 Concepts	OOP + Exception Handling
 IDE	Eclipse / IntelliJ
-📂 Project Structure
+## 📂 Project Structure
+
+```
 com.wipro.ems
 │
 ├── entity
-│     ├── Event.java
-│     ├── Task.java
-│     ├── Staff.java
-│     └── TaskUpdate.java
+│   ├── Event.java
+│   ├── Task.java
+│   ├── Staff.java
+│   └── TaskUpdate.java
 │
 ├── util
-│     ├── EventNotFoundException.java
-│     ├── TaskNotFoundException.java
-│     └── InvalidTaskOperationException.java
+│   ├── EventNotFoundException.java
+│   ├── TaskNotFoundException.java
+│   └── InvalidTaskOperationException.java
 │
 ├── service
-│     └── EventService.java
+│   └── EventService.java
 │
 └── main
-      └── Main.java
+    └── Main.java
+```
 
 🧱 System Design Layers
 Package	Responsibility
